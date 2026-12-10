@@ -8,7 +8,7 @@
   </style>
   <rect x="0.5" y="0.5" width="519" height="299" rx="8" fill="#1b1e2b" stroke="#82aaff"/>
   <text x="40" y="42" class="title">Most Used Languages</text>
-  <rect x="40" y="70" width="251.22924134447214" height="12" rx="6" fill="#f1e05a"/><rect x="291.22924134447214" y="70" width="141.0013201543068" height="12" rx="6" fill="#e34c26"/><rect x="432.2305614987789" y="70" width="16.73791192412123" height="12" rx="6" fill="#3178c6"/><rect x="448.96847342290016" y="70" width="15.85013385101787" height="12" rx="6" fill="#3572A5"/><rect x="464.818607273918" y="70" width="9.278379279304415" height="12" rx="6" fill="#563d7c"/><rect x="474.09698655322245" y="70" width="4.641451083069865" height="12" rx="6" fill="#00ADD8"/><rect x="478.7384376362923" y="70" width="2" height="12" rx="6" fill="#dea584"/><rect x="480.7384376362923" y="70" width="2" height="12" rx="6" fill="#89e051"/>
+  <rect x="40" y="70" width="251.09723647112523" height="12" rx="6" fill="#f1e05a"/><rect x="291.09723647112526" y="70" width="140.9272329926806" height="12" rx="6" fill="#e34c26"/><rect x="432.0244694638058" y="70" width="16.729117223584733" height="12" rx="6" fill="#3178c6"/><rect x="448.75358668739057" y="70" width="16.072997435931306" height="12" rx="6" fill="#3572A5"/><rect x="464.8265841233219" y="70" width="9.273504085337843" height="12" rx="6" fill="#563d7c"/><rect x="474.1000882086597" y="70" width="4.639012297842924" height="12" rx="6" fill="#00ADD8"/><rect x="478.7391005065026" y="70" width="2" height="12" rx="6" fill="#dea584"/><rect x="480.7391005065026" y="70" width="2" height="12" rx="6" fill="#89e051"/>
   
         <circle cx="42" cy="118" r="6" fill="#f1e05a"/>
         <text x="60" y="122" class="lang">TypeScript 57.1%</text>
@@ -17,7 +17,7 @@
         <circle cx="42" cy="152" r="6" fill="#3178c6"/>
         <text x="60" y="156" class="lang">CSS 3.8%</text>
         <circle cx="272" cy="152" r="6" fill="#3572A5"/>
-        <text x="290" y="156" class="lang">HTML 3.6%</text>
+        <text x="290" y="156" class="lang">HTML 3.7%</text>
         <circle cx="42" cy="186" r="6" fill="#563d7c"/>
         <text x="60" y="190" class="lang">EJS 2.1%</text>
         <circle cx="272" cy="186" r="6" fill="#00ADD8"/>
